@@ -26,7 +26,7 @@ Vite + TypeScript sem framework, GSAP 3 com ScrollTrigger, Lenis para rolagem su
 
 ## Cache
 
-public/_headers define Cache-Control de um ano, imutável, para /frames/* e /img/* (lido pela Cloudflare).
+public/_headers define Cache-Control de um ano, imutável, para /frames/* e /img/* (lido pela Cloudflare). Como o navegador não busca de novo um arquivo com o mesmo nome, ao trocar quadros ou imagens de um site já publicado é preciso mudar o nome da pasta ou do arquivo.
 
 ## Testes
 
