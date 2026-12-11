@@ -72,7 +72,7 @@ npm run deploy   # Cloudflare Workers com assets estáticos; precisa de npx wran
 Os quadros saem do vídeo com ffmpeg (`libwebp`). Os argumentos são o vídeo, o número de quadros, o foco horizontal do recorte do celular e a largura do desktop:
 
 ```bash
-BORDA=4 npm run quadros -- caminho/do/video.mp4 141 0.55 1280
+BORDA=4 npm run quadros -- caminho/do/video.mp4 141 0.65 1280
 ```
 
 Depois de trocar o vídeo, atualize `FRAMES` em `src/main.ts`, os intervalos `data-from`/`data-to` das frases em `index.html` e as paradas em `src/passos.ts`.

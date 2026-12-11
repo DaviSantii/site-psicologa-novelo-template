@@ -14,12 +14,15 @@
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:title" content="Helena Duarte | Avaliação Neuropsicológica no Rio de Janeiro" />
     <meta property="og:description" content="Avaliação neuropsicológica de crianças, adolescentes, adultos e idosos no Rio de Janeiro, com escuta cuidadosa e devolutiva detalhada." />
-    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:url" content="https://exemplo.com.br/" />
+    <meta property="og:image" content="https://exemplo.com.br/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
-    <link rel="preload" as="image" href="/img/poster.webp" media="(min-width: 769px)" />
-    <link rel="preload" as="image" href="/img/poster-mobile.webp" media="(max-width: 768px)" />
+    <link rel="preload" as="image" href="/img/profissional-abertura.webp" fetchpriority="high" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -64,32 +67,58 @@
     <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
     <header class="topo" id="topo">
-      <a class="marca" href="#hero" aria-label="Helena Duarte, início">
+      <a class="marca" href="#inicio" aria-label="Helena Duarte, início">
         <span class="marca__nome">Helena Duarte</span>
         <span class="marca__sub">Neuropsicologia</span>
       </a>
-      <nav class="menu" aria-label="Seções">
-        <a href="#sobre">Sobre</a>
-        <a href="#avaliacao">Avaliação</a>
-        <a href="#etapas">Etapas</a>
-        <a href="#consultorios">Consultórios</a>
-      </nav>
-      <a class="botao botao--pequeno" data-cta href="https://wa.me/5500000000000?text=Ol%C3%A1%2C%20Helena!%20Gostaria%20de%20saber%20mais%20sobre%20a%20avalia%C3%A7%C3%A3o%20neuropsicol%C3%B3gica." target="_blank" rel="noopener">Agendar</a>
+      <div class="topo__trilho">
+        <nav class="menu" aria-label="Seções">
+          <a href="#sobre">Sobre</a>
+          <a href="#avaliacao">Avaliação</a>
+          <a href="#etapas">Etapas</a>
+          <a href="#consultorios">Consultórios</a>
+          <a href="#duvidas">Dúvidas</a>
+        </nav>
+        <a class="botao botao--pequeno" data-cta href="https://wa.me/5500000000000?text=Ol%C3%A1%2C%20Helena!%20Gostaria%20de%20saber%20mais%20sobre%20a%20avalia%C3%A7%C3%A3o%20neuropsicol%C3%B3gica." target="_blank" rel="noopener">Agendar</a>
+      </div>
     </header>
 
     <main>
+      <section class="abertura" id="inicio" aria-labelledby="abertura-titulo">
+        <div class="abertura__painel" aria-hidden="true"></div>
+        <div class="abertura__texto">
+          <p class="abertura__kicker">Psicóloga · CRP 00/00000 · Rio de Janeiro</p>
+          <h1 class="abertura__nome" id="abertura-titulo"><span><span>Helena</span></span> <span><span>Duarte</span></span></h1>
+        </div>
+        <img class="abertura__foto" src="/img/profissional-abertura.webp" alt="Ilustração que marca o lugar da foto da profissional" width="905" height="825" fetchpriority="high" />
+        <div class="abertura__base">
+          <div class="abertura__chamada">
+            <p class="abertura__frase">Ela orienta outros profissionais em seus casos e laudos. <strong>E é ela quem avalia você ou seu filho.</strong></p>
+            <a class="botao" data-cta href="https://wa.me/5500000000000?text=Ol%C3%A1%2C%20Helena!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20neuropsicol%C3%B3gica." target="_blank" rel="noopener">Agendar com a Helena</a>
+          </div>
+          <ul class="abertura__provas" aria-label="Por que a Helena">
+            <li><strong>Especialista na área</strong><span>em avaliação neuropsicológica e em autismo.</span></li>
+            <li><strong>Experiência clínica</strong><span>em saúde mental.</span></li>
+            <li><strong>Presencial e online</strong><span>atendimento nos dois formatos.</span></li>
+            <li><strong>Artigos publicados</strong><span>sobre avaliação neuropsicológica.</span></li>
+          </ul>
+        </div>
+      </section>
+
       <section class="hero" id="hero" aria-label="Apresentação">
         <div class="hero__sticky">
-          <picture>
-            <source media="(max-width: 768px)" srcset="/img/poster-mobile.webp" />
-            <img class="hero__poster" src="/img/poster.webp" alt="Novelo de lã azul sobre fundo claro, que se desenrola em linhas retas" fetchpriority="high" width="1280" height="712" />
-          </picture>
-          <canvas class="hero__canvas" aria-hidden="true"></canvas>
+          <div class="hero__media">
+            <picture>
+              <source media="(max-width: 768px)" srcset="/img/poster-mobile.webp" />
+              <img class="hero__poster" src="/img/poster.webp" alt="Novelo de lã azul sobre fundo claro, que se desenrola em linhas retas" width="1280" height="712" />
+            </picture>
+            <canvas class="hero__canvas" aria-hidden="true"></canvas>
+          </div>
           <div class="hero__veil"></div>
 
           <div class="beat beat--um" data-from="0" data-to="0.08">
             <p class="beat__kicker">Avaliação neuropsicológica no Rio de Janeiro</p>
-            <h1>Todo novelo tem uma ponta por onde começar.</h1>
+            <h2>Todo novelo tem uma ponta por onde começar.</h2>
           </div>
           <p class="beat beat--frase" data-from="0.13" data-to="0.48">Atenção, memória, linguagem e emoção, olhadas fio por fio.</p>
           <p class="beat beat--frase" data-from="0.54" data-to="0.74">Até que aquilo que parecia nó vire uma linha que dá para seguir.</p>
@@ -121,7 +150,6 @@
             <h2 class="titulo reveal" id="sobre-titulo">Helena Duarte</h2>
             <p class="sobre__crp">Psicóloga · CRP 00/00000</p>
             <p class="reveal">Sou psicóloga especializada em avaliação neuropsicológica de crianças, adultos e idosos, com foco em TDAH, TEA, dificuldades de aprendizagem e alterações cognitivas e emocionais. Uso instrumentos validados e faço questão de uma devolutiva detalhada, para que cada família e cada paciente saiam entendendo o próprio resultado.</p>
-            <p class="reveal">Também ofereço supervisão clínica e de laudos para outros profissionais. Atendo presencialmente e online.</p>
           </div>
           <dl class="formacao">
             <div class="formacao__item">
@@ -287,6 +315,37 @@
             <p>Teleconsulta por vídeo para primeira conversa e acompanhamento.</p>
             <p class="endereco__nota">Atendimento particular, sem convênio. Pagamento por cartão de crédito ou PIX.</p>
           </article>
+        </div>
+      </section>
+
+      <section class="duvidas secao" id="duvidas" aria-labelledby="duvidas-titulo">
+        <div class="duvidas__grade">
+          <div>
+            <p class="rotulo">Dúvidas frequentes</p>
+            <h2 class="titulo reveal" id="duvidas-titulo">Antes de agendar.</h2>
+          </div>
+          <div class="duvidas__lista">
+            <details>
+              <summary>O atendimento é por convênio?</summary>
+              <p>Não. O atendimento é particular. O pagamento pode ser feito por cartão de crédito ou PIX.</p>
+            </details>
+            <details>
+              <summary>Quantas sessões a avaliação leva?</summary>
+              <p>Depende da idade e da pergunta que motivou a avaliação. O número de sessões é combinado depois da primeira conversa, quando já dá para planejar a testagem.</p>
+            </details>
+            <details>
+              <summary>O que eu recebo no final?</summary>
+              <p>Uma devolutiva detalhada, em conversa, explicando os resultados e as orientações. Quando a situação pede, também um laudo neuropsicológico.</p>
+            </details>
+            <details>
+              <summary>Existe atendimento online?</summary>
+              <p>Sim, há teleconsulta por vídeo. A primeira conversa pode ser online; as etapas que dependem de testagem são combinadas caso a caso.</p>
+            </details>
+            <details>
+              <summary>Atende crianças pequenas?</summary>
+              <p>Sim. Os consultórios atendem crianças de qualquer idade, e a avaliação é adaptada com tarefas e brincadeiras próprias para cada fase.</p>
+            </details>
+          </div>
         </div>
       </section>
 

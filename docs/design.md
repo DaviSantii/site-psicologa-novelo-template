@@ -32,7 +32,7 @@ Acolhedor e preciso, em primeira pessoa quando a profissional fala de si. Sem pr
 
 | Progresso | Momento do vídeo | Frase |
 |---|---|---|
-| 0 a 0,08 | novelo parado | Todo novelo tem uma ponta por onde começar. (h1) |
+| 0 a 0,08 | novelo parado | Todo novelo tem uma ponta por onde começar. (h2) |
 | 0,13 a 0,48 | novelo rola e solta os fios | Atenção, memória, linguagem e emoção, olhadas fio por fio. |
 | 0,54 a 0,74 | novelo sai de cena | Até que aquilo que parecia nó vire uma linha que dá para seguir. |
 | 0,80 a 1 | só as linhas | Nome, CRP, público atendido e botão de agendamento |
@@ -41,17 +41,19 @@ As frases ficam no terço de cima, onde o vídeo é vazio. O novelo ocupa a meta
 
 ## Ordem das seções
 
-1. Topo com a sequência (420vh no desktop com paradas por frase; no celular, uma tela com botão Próximo).
-2. Sobre a profissional e formação: foto principal grande (fixa ao lado do texto no desktop), foto menor no consultório sobreposta no canto, texto e formação.
-3. O que é a avaliação neuropsicológica, com os três fios se desenhando no alto.
-4. Para quem: crianças, adolescentes, adultos e idosos.
-5. O que pode ser investigado: lista tipográfica.
-6. Etapas: quatro passos ligados por um fio SVG que se desenha com a rolagem.
-7. Faixa com parallax (pedras empilhadas).
-8. Opiniões no Doctoralia (número e qualidades mais citadas).
-9. Consultórios: dois endereços e atendimento online.
-10. Chamada final com o último quadro do vídeo.
-11. Rodapé com CRP, telefone e redes.
+1. Abertura: nome grande, foto recortada sobre um painel em arco, uma frase de autoridade, quatro provas e o botão de agendar.
+2. Topo com a sequência (420vh no desktop com paradas por frase; no celular, uma tela com botão Próximo). No celular o vídeo fica embaixo e a frase em cima.
+3. Sobre a profissional e formação: foto principal grande (fixa ao lado do texto no desktop), foto menor no consultório sobreposta no canto, texto e formação.
+4. O que é a avaliação neuropsicológica, com os três fios se desenhando no alto.
+5. Para quem: crianças, adolescentes, adultos e idosos.
+6. O que pode ser investigado: lista tipográfica.
+7. Etapas: quatro passos ligados por um fio SVG que se desenha com a rolagem.
+8. Faixa com parallax (pedras empilhadas).
+9. Opiniões no Doctoralia (número e qualidades mais citadas).
+10. Consultórios: dois endereços e atendimento online.
+11. Dúvidas frequentes (details/summary, sem JavaScript).
+12. Chamada final com o último quadro do vídeo.
+13. Rodapé com CRP, telefone e redes.
 
 ## Movimento
 
